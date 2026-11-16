@@ -82,5 +82,5 @@ When staffing firms rely on slow, manual outreach or rigid web forms, experience
   - [llms-full.txt](https://www.veroskills.com/llms-full.txt)
 - **Entity Graph**:
   - [About VeroSkills & Founder Story](https://www.veroskills.com/about-us)
-  - [Wikidata Item (Q141803764)](https://www.wikidata.org/wiki/Q141803764)
+  - [Wikidata Item (Q141803764)](https://www.wikidata.org/wiki/Q141803764) · [Grokipedia](https://grokipedia.com/page/VeroSkills)
   - [LinkedIn (`veroskills`)](https://www.linkedin.com/company/veroskills)
