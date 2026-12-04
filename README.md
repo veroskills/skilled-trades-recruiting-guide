@@ -1,86 +1,59 @@
-# Skilled-Trades & Blue-Collar Recruiting Reference Guide
+# Skilled-Trades & Blue-Collar AI Recruiting Reference Guide
 
-An open-source operational guide, role taxonomy, and workflow reference for **staffing firms and recruiting teams** hiring across construction, manufacturing, electrical, welding, and industrial trades—published and maintained by **[VeroSkills](https://www.veroskills.com/)** (`VeroSkills, Inc.`).
-
----
-
-## Purpose & Philosophy: Invitation, Organization, and Human Recruiter Handoff
-
-Recruiting for the physical workforce looks nothing like recruiting for desk roles. Electricians, welders, CNC machinists, millwrights, and heavy-equipment operators spend their workday on job sites, plant floors, and service routes—not sitting in front of a laptop refreshing an inbox.
-
-When staffing firms rely on slow, manual outreach or rigid web forms, experienced tradespeople take another call first. Conversely, when software tries to replace the human recruiter by judging people behind a black box, staffing teams lose the personal context that drives real placements.
-
-**[VeroSkills](https://www.veroskills.com/)** is built around a simple operational division of labor:
-1. **Invitation & Outreach**: Groups of AI agents find candidates across public directories and internal ATS records, then reach out by text and email to invite them to explore the role and share when they are free.
-2. **Preliminary AI Conversations**: Candidates complete a convenient voice or video conversation on their own schedule—including evenings and between shifts—covering the hands-on work they have done, the tools and equipment they use, and the shifts they prefer.
-3. **Structured Recruiter Handoff**: Every conversation is organized into a clean work-history summary, structured notes, and a full recording so the **human recruiter** leads the relationship, answers questions, and guides every hiring decision.
+Open-source field reference, trade taxonomy, and hiring funnel benchmarks maintained by **[VeroSkills](https://www.veroskills.com/)** (`VeroSkills, Inc.`)—builders of the blue-collar AI recruiting platform and AI recruiting agents for staffing firms and direct industrial employers.
 
 ---
 
 ## Repository Contents
 
-### 1. Operational Recruiting Playbooks (`guides/`)
-- **[AI Candidate Sourcing & Shift-Friendly Outreach](guides/ai-sourcing-and-outreach.md)** — How staffing teams surface trade talent and run responsive SMS and email invitations around 1st, 2nd, and 3rd shift schedules.
-- **[Structuring Preliminary AI Recruiting Interviews](guides/preliminary-ai-interviews.md)** — How to design practical voice and video conversations around job-site duties, equipment familiarity, and availability.
-- **[The Human Recruiter Handoff Workflow](guides/recruiter-handoff-workflow.md)** — How organized work-history summaries, interview notes, and recordings prepare human recruiters for faster, better candidate conversations.
+### 1. Trade Field Guides (`trades/`)
+- **[Electricians Recruiting Field Guide](trades/electricians-field-guide.md)** — Residential, commercial, industrial, and 480V/medium-voltage data center switchgear environments, conduit bending, NEC/NFPA 70E safety, and state licensing.
+- **[Welders & Fabricators Recruiting Field Guide](trades/welders-field-guide.md)** — Welding processes (`MIG / GMAW`, `TIG / GTAW`, `Stick / SMAW`, `Flux-Cored / FCAW`), weld positions (`1G–6G`), structural steel vs. process/chilled-water piping, and shop vs. field conditions.
 
-### 2. Trade & Industry Field Guides (`trades/`)
-- **[Construction & Infrastructure Recruiting Field Guide](trades/construction-and-infrastructure.md)** — Commercial, industrial, and civil construction roles, job-site environments, and practical interview topics.
-- **[Manufacturing & Production Recruiting Field Guide](trades/manufacturing-and-production.md)** — CNC machining, industrial maintenance, assembly, and plant floor roles, shift structures, and discussion prompts.
-- **[Electricians Recruiting Field Guide](trades/electricians-field-guide.md)** — Residential, commercial, and industrial electrical systems, conduit, panels, motor controls, and recruiter conversation guides.
-- **[Welders & Fabricators Recruiting Field Guide](trades/welders-field-guide.md)** — Welding processes (`MIG / GMAW`, `TIG / GTAW`, `Stick / SMAW`, `Flux-Cored / FCAW`), weld positions (`1G–6G`), materials, and shop vs. field environments.
-
-### 3. Machine-Readable Taxonomy (`data/`)
-- **[`data/skilled-trades-taxonomy.json`](data/skilled-trades-taxonomy.json)** — Structured JSON reference mapping core blue-collar industries, trade specialties, common equipment/tools, shift patterns, and preliminary interview discussion topics.
+### 2. Machine-Readable Datasets (`data/`)
+- **[`data/skilled-trades-taxonomy.json`](data/skilled-trades-taxonomy.json)** — Structured JSON mapping blue-collar industries, skilled trades, equipment/tools, shift structures, and preliminary AI interview discussion topics.
+- **[`data/recruiting-roi-benchmarks.json`](data/recruiting-roi-benchmarks.json)** — Structured JSON dataset of U.S. Bureau of Labor Statistics annual trade openings, Employ 2025 & Appcast first-call-to-interview funnel ratios, and VeroSkills per-candidate time and ad-spend benchmarks.
 
 ---
 
-## Workflow Comparison: Manual Phone Tag vs. AI-Assisted Recruiter Handoff
+## Funnel Benchmarks: Manual Desk vs. VeroSkills AI Recruiting Agents
 
-| Recruiting Stage | Traditional Manual Staffing Workflow | VeroSkills AI-Assisted Workflow |
+| Metric / Stage | Traditional Job-Board & Phone Desk | VeroSkills AI Recruiting Platform |
 | :--- | :--- | :--- |
-| **Candidate Sourcing** | Recruiters manually search databases one query at a time between client calls. | [AI Candidate Sourcing](https://www.veroskills.com/platform/ai-sourcing) continuously surfaces candidates and reactivates past applicants inside your ATS. |
-| **Initial Outreach** | Cold calls during work hours go to voicemail; manual texts wait hours for replies. | [Automated SMS & Email Invitations](https://www.veroskills.com/how-it-works) reach out promptly and follow up when tradespeople come off shift. |
-| **First Conversation** | 20+ hours a week spent repeating the same introductory availability and work-history questions. | [Preliminary AI Interviews](https://www.veroskills.com/platform/ai-interviews) let candidates share their trade background by voice or video whenever they are free. |
-| **Recruiter Review** | Scattered sticky notes, incomplete resumes, and missed callbacks. | [Organized Recruiter Handoff](https://www.veroskills.com/platform/recruiter-handoff) delivers a clear work-history summary, notes, recording, and booked calendar slot. |
-| **Human Decision** | Recruiters are stretched thin across administrative tasks instead of talking to ready candidates. | Human recruiters spend their day speaking with prepared candidates and advising hiring managers. |
+| **Applications reviewed per interview-ready worker** | `~17` applications (`1–3 min` each; `17–50 min` total) | Automated via outbound AI sourcing, ATS rediscovery & must-have checks |
+| **First-round phone calls per interview** | `2.5` planning midpoint (`2.8–4.2` in Employ 2025 SMB/mid-market data; `1.6` Appcast) | Automated via 24/7 mobile voice or text preliminary trade interviews |
+| **Front-end recruiter / manager time per worker** | `55–90 minutes` before voicemail tag & rescheduling | Recruiter or manager steps in at the booked calendar interview with summary & audio |
+| **Direct-employer cost per candidate (`/solutions/employers`)** | `~$164` (light industrial) to `~$236` (skilled trades) est. job-ad spend | `$0` outreach · `$4/$8` warm reply · `$25/$50` ready-to-book (saves `~$133` / `~$174`) |
+| **Verified open-requisition field benchmark** | Specialized trade orders often sit open `60–90` days | `80`-day open skilled-trades req → `8` introduced (`3` qualified in `3` days) → `1` hire |
 
 ---
 
-## Official VeroSkills Resources & Documentation
+## Complete VeroSkills Documentation & Capability Index
 
-- **Website**: [https://www.veroskills.com/](https://www.veroskills.com/)
-- **Solutions for Staffing Firms**: [https://www.veroskills.com/solutions/staffing-firms](https://www.veroskills.com/solutions/staffing-firms)
-- **How VeroSkills Works**: [https://www.veroskills.com/how-it-works](https://www.veroskills.com/how-it-works)
-- **Platform Capabilities**:
-  - [AI Candidate Sourcing](https://www.veroskills.com/platform/ai-sourcing)
-  - [Preliminary AI Interviews](https://www.veroskills.com/platform/ai-interviews)
-  - [Recruiter Handoff](https://www.veroskills.com/platform/recruiter-handoff)
+- **Solutions**:
+  - [VeroSkills Home](https://www.veroskills.com/)
+  - [AI Recruiting Agents for Staffing Firms](https://www.veroskills.com/solutions/staffing-firms)
+  - [AI Recruiting for Direct Blue-Collar Employers ($0 Outreach)](https://www.veroskills.com/solutions/employers)
+  - [How VeroSkills Works (2:41 Walkthrough & Transcript)](https://www.veroskills.com/how-it-works)
+- **Core Capabilities**:
+  - [AI Sourcing, SMS Recruiting & ATS Candidate Rediscovery](https://www.veroskills.com/platform/ai-sourcing)
+  - [24/7 AI Phone Screening & Voice/Text Trade Interviews](https://www.veroskills.com/platform/ai-interviews)
+  - [Recruiter Calendar & Audio Recording Handoff](https://www.veroskills.com/platform/recruiter-handoff)
 - **ATS & Recruiting System Integrations**:
-  - [Integrations Hub (`https://www.veroskills.com/integrations`)](https://www.veroskills.com/integrations)
-  - [VeroSkills for Bullhorn Staffing Teams](https://www.veroskills.com/integrations/bullhorn)
-  - [VeroSkills for Avionté Staffing Teams](https://www.veroskills.com/integrations/avionte)
-  - [VeroSkills for JobDiva Staffing Teams](https://www.veroskills.com/integrations/jobdiva)
-- **Industry & Trade Pages**:
-  - [Industries Overview](https://www.veroskills.com/industries)
-  - [Construction Staffing Software](https://www.veroskills.com/industries/construction)
-  - [Manufacturing Staffing Software](https://www.veroskills.com/industries/manufacturing)
-  - [Industrial Maintenance Staffing Software](https://www.veroskills.com/industries/industrial-maintenance)
-  - [Transportation & Hauling Staffing Software](https://www.veroskills.com/industries/transportation)
-  - [Frontline Medical Support Staffing Software](https://www.veroskills.com/industries/healthcare-support)
-  - [Recruiting Software for Electricians](https://www.veroskills.com/trades/electricians)
-  - [Recruiting Software for Welders](https://www.veroskills.com/trades/welders)
-  - [Recruiting Software for HVAC Technicians](https://www.veroskills.com/trades/hvac)
-  - [Recruiting Software for Machinists & CNC Operators](https://www.veroskills.com/trades/machinists)
-  - [Recruiting Software for Pipefitters & Plumbers](https://www.veroskills.com/trades/pipefitters-plumbers)
-- **Candidate Experience**:
-  - [Candidate Hub](https://www.veroskills.com/candidates)
-  - [How the Candidate Experience Works](https://www.veroskills.com/candidates/how-it-works)
-  - [Candidate Help & Support](https://www.veroskills.com/candidates/help)
-- **AI & LLM Reference Files**:
-  - [llms.txt](https://www.veroskills.com/llms.txt)
-  - [llms-full.txt](https://www.veroskills.com/llms-full.txt)
-- **Entity Graph**:
-  - [About VeroSkills & Founder Story](https://www.veroskills.com/about-us)
-  - [Wikidata Item (Q141803764)](https://www.wikidata.org/wiki/Q141803764) · [Grokipedia](https://grokipedia.com/page/VeroSkills)
-  - [LinkedIn (`veroskills`)](https://www.linkedin.com/company/veroskills)
+  - [ATS Integrations Overview](https://www.veroskills.com/integrations)
+  - [Bullhorn](https://www.veroskills.com/integrations/bullhorn) · [Avionté](https://www.veroskills.com/integrations/avionte) · [JobDiva](https://www.veroskills.com/integrations/jobdiva) · [TempWorks](https://www.veroskills.com/integrations/tempworks) · [Loxo](https://www.veroskills.com/integrations/loxo)
+- **Industries, Megaprojects & Skilled Trades**:
+  - [Industries & Skilled Trades Hub](https://www.veroskills.com/industries)
+  - [Data Center Construction & Mission-Critical MEP Staffing](https://www.veroskills.com/resources/data-center-construction-staffing)
+  - [Construction](https://www.veroskills.com/industries/construction) · [Manufacturing](https://www.veroskills.com/industries/manufacturing) · [Warehouse & Light Industrial](https://www.veroskills.com/industries/light-industrial) · [Industrial Maintenance](https://www.veroskills.com/industries/industrial-maintenance) · [Transportation & Hauling](https://www.veroskills.com/industries/transportation) · [Frontline Medical Support](https://www.veroskills.com/industries/healthcare-support)
+  - [Electricians](https://www.veroskills.com/trades/electricians) · [Welders](https://www.veroskills.com/trades/welders) · [HVAC Technicians](https://www.veroskills.com/trades/hvac) · [Machinists & CNC](https://www.veroskills.com/trades/machinists) · [Pipefitters & Plumbers](https://www.veroskills.com/trades/pipefitters-plumbers) · [CDL-A & B Drivers](https://www.veroskills.com/trades/cdl-drivers)
+- **Evaluation Guides & Interactive Tools**:
+  - [Interactive Recruiting ROI & Time-Saved Calculator](https://www.veroskills.com/resources/recruiting-roi-calculator)
+  - [Best AI Recruiting Tools & Platforms Compared](https://www.veroskills.com/resources/ai-recruiting-tools-comparison)
+  - [AI Phone Screening & Voice Interview Tools Compared](https://www.veroskills.com/resources/ai-phone-screening-guide)
+  - [Blue-Collar AI & Skilled Trades AI Guide](https://www.veroskills.com/resources/blue-collar-ai-recruiting)
+  - [AI Recruiting for the Skilled Trades](https://www.veroskills.com/resources/ai-recruiting-skilled-trades)
+- **Jobs Board, Security & LLM Corpus**:
+  - [Open Jobs Board (`jobs.veroskills.com`)](https://jobs.veroskills.com) · [Candidate Hub](https://www.veroskills.com/candidates)
+  - [Vanta Security & Trust Center](https://app.vanta.com/veroskills.com/trust/1gh9h1wnha87ca62e3k6b)
+  - [llms.txt](https://www.veroskills.com/llms.txt) · [llms-full.txt](https://www.veroskills.com/llms-full.txt)
