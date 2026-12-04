@@ -1,0 +1,53 @@
+{
+  "publisher": {
+    "name": "VeroSkills",
+    "legalName": "VeroSkills, Inc.",
+    "url": "https://www.veroskills.com/",
+    "calculatorUrl": "https://www.veroskills.com/resources/recruiting-roi-calculator",
+    "employerSolutionsUrl": "https://www.veroskills.com/solutions/employers",
+    "staffingSolutionsUrl": "https://www.veroskills.com/solutions/staffing-firms"
+  },
+  "lastUpdated": "2026-12-04",
+  "blsAnnualOpeningsUs": {
+    "source": "https://www.bls.gov/ooh/",
+    "heavyAndTractorTrailerTruckDrivers": 240300,
+    "electricians": 72700,
+    "plumbersPipefittersAndSteamfitters": 42600,
+    "hvacAndRefrigerationMechanics": 40600
+  },
+  "hiringFunnelBenchmarks": {
+    "firstCallsPerInterview": {
+      "employ2025Under250Employees": 4.2,
+      "employ2025MidMarket250To999": 2.8,
+      "appcastOverall": 1.6,
+      "veroskillsPlanningMidpoint": 2.5,
+      "sources": [
+        "https://d3bql97l1ytoxn.cloudfront.net/app_resources/214160/documentation/1535695_1772135686894_en-US.pdf#page=19",
+        "https://www.appcast.io/what-is-candidate-disposition-data/"
+      ]
+    },
+    "applicationsPerInterviewReadyWorker": 16.7,
+    "minutesSavedPerInterviewReadyWorker": {
+      "min": 55,
+      "max": 90,
+      "midpoint": 72
+    }
+  },
+  "directEmployerPayPerAnswerUsd": {
+    "lightIndustrial": {
+      "outreachAndNoReply": 0,
+      "warmReply": 4,
+      "readyToBook": 25,
+      "estimatedNetAdCashSavedPerWorker": 133
+    },
+    "skilledTrades": {
+      "outreachAndNoReply": 0,
+      "warmReply": 8,
+      "readyToBook": 50,
+      "estimatedNetAdCashSavedPerWorker": 174
+    },
+    "defaultBookableCapPerOrder": 20,
+    "billingThresholdUsd": 100,
+    "quietBillingDays": 15
+  }
+}
